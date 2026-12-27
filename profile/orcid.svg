@@ -1,7 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="40" viewBox="0 0 96 40">
+  <title>ORCID</title>
+  <path fill="#102344" stroke="#48729c" d="M5 3H91V5H94V35H91V37H5V35H2V5H5Z"/>
+  <g transform="translate(7 10) scale(.83333)">
   <circle cx="12" cy="12" r="11.5" fill="#a6ce39" stroke="#355a31"/>
   <g fill="#172b17">
     <circle cx="7" cy="6.75" r="1.1"/>
     <path fill-rule="evenodd" d="M6.1 9h1.8v9H6.1zM10 6h4a6 6 0 0 1 0 12h-4zm1.8 1.7v8.6H14a4.3 4.3 0 0 0 0-8.6z"/>
   </g>
+  </g>
+  <text x="59" y="24.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#f4fbff">ORCID</text>
 </svg>

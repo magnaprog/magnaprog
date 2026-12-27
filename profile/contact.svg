@@ -1,4 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="40" viewBox="0 0 96 40">
+  <title>Contact</title>
+  <path fill="#102344" stroke="#48729c" d="M5 3H91V5H94V35H91V37H5V35H2V5H5Z"/>
+  <g transform="translate(7 10) scale(.83333)">
   <path fill="#102344" stroke="#5186ad" d="M4.5.5h15v2h2v2h2v15h-2v2h-2v2h-15v-2h-2v-2h-2v-15h2v-2h2z"/>
   <path fill="#ffcd8e" d="M4 6h16v12H4z"/><path fill="none" stroke="#192948" stroke-width="1.6" d="m4 7 8 6 8-6"/>
+  </g>
+  <text x="59" y="24.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#f4fbff">Contact</text>
 </svg>

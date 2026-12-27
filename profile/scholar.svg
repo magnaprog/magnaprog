@@ -1,5 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="40" viewBox="0 0 96 40">
+  <title>Scholar</title>
+  <path fill="#102344" stroke="#48729c" d="M5 3H91V5H94V35H91V37H5V35H2V5H5Z"/>
+  <g transform="translate(7 10) scale(.83333)">
   <path fill="#102344" stroke="#5186ad" d="M4.5.5h15v2h2v2h2v15h-2v2h-2v2h-15v-2h-2v-2h-2v-15h2v-2h2z"/>
   <!-- Google Scholar mark via Simple Icons, CC0. -->
   <g fill="#f8fcff" transform="translate(3.5 3.5) scale(.70833)"><path d="M5.242 13.769L0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"/></g>
+  </g>
+  <text x="59" y="24.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#f4fbff">Scholar</text>
 </svg>
