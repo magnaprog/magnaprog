@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="114" height="46" viewBox="0 0 114 46">
+  <title>Northrop Grumman</title>
+  <path fill="#102344" stroke="#48729c" d="M5 3H109v2h3v36h-3v2H5v-2H2V5H5Z"/>
+  <path fill="#8bbfda" d="M6 4h8v1H6zM100 41h8v1h-8z"/>
+  <g shape-rendering="crispEdges" transform="translate(7 7) scale(2)">
+    <path fill="#80baff" d="M2 4h1V3h2V2h6v1h2v1h1v9h-2v1H4v-1H2z"/>
+    <path fill="#eff9ff" d="M4 4h8v1H4zM6 3h4v1H6z"/>
+    <path fill="#102344" d="M2 5h2v1h8V5h2v1h-2v1H4V6H2zM2 9h2v1h8V9h2v1h-2v1H4v-1H2z"/>
+    <path fill="#60e1d6" d="M5 8h1v1H5zM5 12h1v1H5z"/>
+    <path fill="#ffe598" d="M7 8h1v1H7zM7 12h1v1H7z"/>
+  </g>
+  <text fill="#eff9ff" x="75" y="20" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="12">Northrop</text>
+  <text fill="#eff9ff" x="75" y="34" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="12">Grumman</text>
+</svg>
