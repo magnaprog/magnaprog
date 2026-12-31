@@ -2,13 +2,5 @@
   <title>NASA Jet Propulsion Laboratory</title>
   <path fill="#102344" stroke="#48729c" d="M5 3H109v2h3v36h-3v2H5v-2H2V5H5Z"/>
   <path fill="#8bbfda" d="M6 4h8v1H6zM100 41h8v1h-8z"/>
-  <g shape-rendering="crispEdges" transform="translate(7 7) scale(2)">
-    <path fill="#80baff" d="M1 9h2V8h2v1h1v2H5v1H3v-1H1zM10 4h2V3h2v1h1v2h-2v1h-2V6h-1z"/>
-    <path fill="#60e1d6" d="M1 9h1v1H1zM3 8h1v1H3zM12 4h1v1h-1zM14 5h1v1h-1z"/>
-    <path fill="#eff9ff" d="M6 6h2V5h2v1h1v2h-1v1H9v1H7v1H6V9H5V7h1zM4 3h1v1H4zM1 5h1v1H1z"/>
-    <path fill="#ffad5d" d="M6 7h3v3H6zM10 9h1v1h-1zM11 10h2v1h-2z"/>
-    <path fill="#60e1d6" d="M4 14h2v-1h3v-1h4v-1h3v2h-4v1H9v1H4z"/>
-    <path fill="#3670b2" d="M7 15h3v-1h3v-1h3v3H7z"/>
-  </g>
-  <text fill="#eff9ff" x="75" y="27" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="12">NASA JPL</text>
+  <image x="23" y="10" width="68" height="26" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALwAAAA4CAMAAABwtmJXAAAAZlBMVEUAAAD///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////+Vn2moAAAAInRSTlMAoP/fIL+QUAGe75/eQP5/cO6+gDBgYc4RryFfjxDPbrCu2v1PzgAAAclJREFUeAHV1geSgzAQRNH2IGyCENkBNt7/klvJ2fLSjpp/gldNkDCpmZwWAYARviieL3BcEslpKR4QgSfKcqMSvy03ivFiC8V4caVivLhKMV5coRgvtVGMl0Yz3hWK8dJoxrtCMV5azfg6JHyc+4rlUq4LCN/Dm2kv4SsdeGAp56Va8GjlrJUa/DqT06wafDKT05waPFqdeP34ZKMYP5wzreZfZaMF3+o9pLqZnOfGgPCb2FcU/sWsyoTKIiB8XwnVR1B4RELkTFj4XohShIVHTA4fFL6Ybk8RGJ6Y3prw8FOndx3Cw0+c3o0IET9p+nrEa/AbDo9c/svZDlfwGzysQUi8+Y9el5+4hq8HMCX+hi8Wj/aafEu/gpfVkPjDSYvcW5wJjf9cWU+r9LsA4Mdvi/2iDsdFwuXHs23xRBZH9UL29U68G+8aXn4eiZ8Jmf28Z3gZH4hHJWwtdplI2Mwj8Wthqz+xrRS2HI/EJzE//b3DPwyP4vbpZ8KW4rH4ZH7r9EbY7OeD8Vhbenpz2/DW4NF4DLQ+3wp4+6PxvN4ZfnjXGDB4Qu+EKgYGjl5XAIUn6jm+K9C46dm0/8RBxp3V45763xXBaf4ATyRHvsGKIIgAAAAASUVORK5CYII="/>
 </svg>
