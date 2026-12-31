@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -2 18 20" width="32" height="36" shape-rendering="crispEdges">
+  <title>Slides</title>
+  <path fill="#698bb3" d="M3 0H15V1H16V2H18V16H16V17H15V18H3V17H2V16H0V2H2V1H3Z"/>
+  <path fill="#102344" d="M3 1H15V2H16V3H17V15H16V16H15V17H3V16H2V15H1V3H2V2H3Z"/>
+  <path fill="#83b4ef" d="M2 6h12v9H2z"/>
+  <path fill="#102344" d="M3 5h12v9H3z"/>
+  <path fill="#ffc06b" d="M4 4h12v9H4z"/>
+  <path fill="#102344" d="M5 5h10v7H5z"/>
+  <path fill="#fff3bf" d="M6 8h2v3H6zM9 6h2v5H9zM12 7h2v4h-2z"/>
+</svg>
