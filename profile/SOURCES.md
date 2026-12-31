@@ -6,9 +6,13 @@ Each badge is a self-contained SVG. The profile embeds these files directly so i
 
 The [FDL Heliolab](https://heliolab.ai/) and [micro1](https://www.micro1.ai/) wordmarks come from their site headers. The Mercor symbol comes from [Mercor’s documentation](https://talent.docs.mercor.com/welcome). These badges identify work listed on the [résumé](https://magnapercept.com/resume).
 
-The [JPL logo](https://github.com/nasa-jpl/explorer-1/blob/main/packages/common/src/images/png/brand-jpl-logo-FFFFFF-94h28w@2x.png) comes from JPL’s Explorer 1 project. Its [license](JPL-LICENSE.txt) is included here. The [Lockheed Martin logo](https://www.lockheedmartin.com/content/dam/lockheed-martin/general/lm-logo.svg) and [Northrop Grumman wordmark](https://www.northropgrumman.com/) come from their corporate sites.
+The [NASA insignia](https://www.nasa.gov/wp-content/themes/nasa/assets/images/nasa-logo.svg) sits beside the JPL mark in the experience badge. The [JPL logo](https://github.com/nasa-jpl/explorer-1/blob/main/packages/common/src/images/png/brand-jpl-logo-FFFFFF-94h28w@2x.png) comes from JPL’s Explorer 1 project. Its [license](JPL-LICENSE.txt) is included here. The [Lockheed Martin logo](https://www.lockheedmartin.com/content/dam/lockheed-martin/general/lm-logo.svg) and [Northrop Grumman wordmark](https://www.northropgrumman.com/) come from their corporate sites.
 
 The LinkedIn experience badge uses the wordmark from [LinkedIn’s brand downloads](https://brand.linkedin.com/downloads). The separate LinkedIn contact button includes its Font Awesome attribution in the SVG. The Harmonized Cryogenics badge uses the logo from the [company’s About page](https://www.harmonizedcryo.com/pagew).
+
+## Project icons
+
+The icons keep the original pixel art at one SVG unit per CSS pixel in the README. Blank margins inside the SVGs keep the links at least 24 pixels wide and 27 pixels tall.
 
 ## Skills
 
