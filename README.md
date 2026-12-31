@@ -14,21 +14,21 @@ I’m an aerospace engineer and AI researcher. At [FDL Heliolab](https://fdl.ai/
 
 ## <picture><img src="profile/neurips-2026.svg" alt="" width="54" height="17" align="middle"></picture> NeurIPS workshops,&nbsp;2026
 
-**QuantCortex** · [Trust-AI-Eval](https://neurips.cc/virtual/2026/loc/sydney/workshop/137525)<br>
+**Financial ML backtesting evaluations** · [Trust-AI-Eval](https://neurips.cc/virtual/2026/loc/sydney/workshop/137525)<br>
 How do trading costs and execution rules affect financial ML backtests?<br>
 [<img src="profile/paper.svg" width="24" height="27" alt="Read the QuantCortex paper">](https://arxiv.org/abs/2611.39297 "Read the QuantCortex paper") [<img src="profile/poster.svg" width="24" height="27" alt="View the QuantCortex poster">](https://github.com/magnaprog/quantcortex/blob/main/docs/quantcortex-poster.pdf "View the QuantCortex poster") [<img src="profile/program.svg" width="24" height="27" alt="QuantCortex in the NeurIPS program">](https://neurips.cc/virtual/2026/loc/sydney/178268 "QuantCortex in the NeurIPS program") [<img src="profile/code.svg" width="24" height="27" alt="Browse the QuantCortex code">](https://github.com/magnaprog/quantcortex "Browse the QuantCortex code") [<img src="profile/fees.svg" width="44" height="27" alt="Compare trading costs in QuantCortex">](https://magnapercept.com/research/quantcortex "Compare trading costs in QuantCortex")
 
-**Ocean pressure and VAEs** · [PriGM](https://neurips.cc/virtual/2026/loc/paris/workshop/137635)<br>
+**VAEs theory on ocean applications** · [PriGM](https://neurips.cc/virtual/2026/loc/paris/workshop/137635)<br>
 An input skip can lower reconstruction error and preserve the output distribution.<br>
 [<img src="profile/paper.svg" width="24" height="27" alt="Read the input skip VAE paper">](https://arxiv.org/abs/2610.37456 "Read the input skip VAE paper") [<img src="profile/poster.svg" width="24" height="27" alt="View the input skip VAE poster">](https://github.com/magnaprog/vae-skip-reparam/blob/main/presentation/Poster.pdf "View the input skip VAE poster") [<img src="profile/program.svg" width="24" height="27" alt="Find the input skip paper in the NeurIPS program">](https://neurips.cc/virtual/2026/search?query=Input+Skip "Find the input skip paper in the NeurIPS program") [<img src="profile/schedule.svg" width="24" height="27" alt="View the PriGM workshop schedule">](https://sites.google.com/view/prigmneurips2026/home "View the PriGM workshop schedule") [<img src="profile/code.svg" width="24" height="27" alt="Browse the input skip VAE code">](https://github.com/magnaprog/vae-skip-reparam "Browse the input skip VAE code") [<img src="profile/copy.svg" width="44" height="27" alt="Adjust the weight on each pressure reading">](https://magnapercept.com/research/dart "Adjust the weight on each pressure reading")
 
-**Solar wind reconstruction** · [PriGM](https://neurips.cc/virtual/2026/loc/paris/workshop/137635)<br>
+**Diffusion model and solar wind** · [PriGM](https://neurips.cc/virtual/2026/loc/paris/workshop/137635)<br>
 Conditional diffusion fills solar wind gaps under magnetic field constraints.<br>
 [<img src="profile/paper.svg" width="24" height="27" alt="Read the solar wind diffusion paper">](https://arxiv.org/abs/2611.38528 "Read the solar wind diffusion paper") [<img src="profile/poster.svg" width="24" height="27" alt="View the solar wind diffusion poster">](https://github.com/magnaprog/diffusion-constraints/blob/main/presentation/Poster.pdf "View the solar wind diffusion poster") [<img src="profile/program.svg" width="24" height="27" alt="Find the solar wind diffusion paper in the NeurIPS program">](https://neurips.cc/virtual/2026/search?query=Algebraic+Completion "Find the solar wind diffusion paper in the NeurIPS program") [<img src="profile/code.svg" width="24" height="27" alt="Browse the solar wind diffusion code">](https://github.com/magnaprog/diffusion-constraints "Browse the solar wind diffusion code") [<img src="profile/wind.svg" width="44" height="27" alt="Reveal the missing hour of solar wind data">](https://magnapercept.com/research/solar "Reveal the missing hour of solar wind data")
 
 ## <picture><img src="profile/neurips-2025.svg" alt="" width="54" height="17" align="middle"></picture> NeurIPS workshops,&nbsp;2025
 
-**Reasoning With a Star** · [ML4PS](https://neurips.cc/virtual/2025/loc/san-diego/workshop/109577)<br>
+**Agentic and LLM scientific reasoning** · [ML4PS](https://neurips.cc/virtual/2025/loc/san-diego/workshop/109577)<br>
 A heliophysics benchmark checks the units and algebra in AI agents’ answers.<br>
 [<img src="profile/paper.svg" width="24" height="27" alt="Read Reasoning With a Star">](https://arxiv.org/abs/2511.20694 "Read Reasoning With a Star") [<img src="profile/poster.svg" width="24" height="27" alt="View the Reasoning With a Star poster">](https://neurips.cc/media/PosterPDFs/NeurIPS%202025/123037.png "View the Reasoning With a Star poster") [<img src="profile/program.svg" width="24" height="27" alt="Reasoning With a Star in the NeurIPS program">](https://neurips.cc/virtual/2025/loc/san-diego/123037 "Reasoning With a Star in the NeurIPS program") [<img src="profile/data.svg" width="24" height="27" alt="Browse the Reasoning With a Star dataset">](https://huggingface.co/datasets/SpaceML/ReasoningWithAStar "Browse the Reasoning With a Star dataset") [<img src="profile/tail.svg" width="44" height="27" alt="Try the heliophysics problems">](https://magnapercept.com/research/reasoning "Try the heliophysics problems")
 
@@ -38,11 +38,11 @@ The system routes heliophysics questions to agents with specialized tools.<br>
 
 ## <picture><img src="profile/noaa.svg" alt="" width="54" height="17" align="middle"></picture> [NOAA AI Workshop](https://www.noaa.gov/ai/events/8th-ncai-workshop-2026)
 
-**Ocean hazard assessment**<br>
+**Agentic AI for ocean hazard assessment**<br>
 An AI agent flags unusual seafloor pressure readings for review after earthquakes.<br>
 [<img src="profile/program.svg" width="24" height="27" alt="Ocean hazard assessment in the NOAA program, March 19, 2026">](https://www.noaa.gov/ai/events/8th-ncai-workshop-2026#:~:text=Agentic%20AI%20for%20Near-Real-Time%20Ocean%20Hazard%20Assessment "Ocean hazard assessment in the NOAA program, March 19, 2026") [<img src="profile/buoy.svg" width="44" height="27" alt="Remove a pressure dip and check the review score">](https://magnapercept.com/research/hazard "Remove a pressure dip and check the review score")
 
-**Ocean Analysis Toolbox**<br>
+**AI toolbox for ocean analysis**<br>
 Compare seafloor pressure from buoys, models, and GRACE in MATLAB.<br>
 [<img src="profile/program.svg" width="24" height="27" alt="Ocean Analysis Toolbox in the NOAA program, August 26, 2026">](https://noaaai2026.sched.com/event/d4a4bda075032d585ed32c4dd2a70825 "Ocean Analysis Toolbox in the NOAA program, August 26, 2026") [<img src="profile/recording.svg" width="24" height="27" alt="Watch the NOAA data tools session">](https://youtu.be/hBf8fQwnenw "Watch the NOAA data tools session") [<img src="profile/interface.svg" width="24" height="27" alt="See the original JPL interface">](https://magnapercept.com/profile#jpl "See the original JPL interface") [<img src="profile/spikes.svg" width="44" height="27" alt="Test the spike filter on simulated data">](https://magnapercept.com/research/toolbox "Test the spike filter on simulated data")
 
@@ -58,11 +58,11 @@ A physics-informed convolutional autoencoder detects anomalies in the solar wind
 Does [pretraining on Earth imagery](https://github.com/magnaprog/CETUS/tree/main/experiments/encoder-comparisons) help classify terrain in radar images of Titan?<br>
 [<img src="profile/paper.svg" width="24" height="27" alt="Read the CETUS preprint">](https://arxiv.org/abs/2610.07576 "Read the CETUS preprint") [<img src="profile/code.svg" width="24" height="27" alt="Browse the CETUS code">](https://github.com/magnaprog/CETUS "Browse the CETUS code") [<img src="profile/data.svg" width="24" height="27" alt="Download the Titan radar data">](https://github.com/magnaprog/CETUS/releases/tag/v0.2.0 "Download the Titan radar data") [<img src="profile/atlas.svg" width="44" height="27" alt="Explore the Titan radar atlas">](https://magnapercept.com/research/titan "Explore the Titan radar atlas")
 
-**ARES research platform**<br>
+**Autonomous agentic research and engineering platform**<br>
 Trace results reported by coding agents back to the source code and run logs.<br>
 [<img src="profile/checks.svg" width="24" height="27" alt="Read the numerical checks for CETUS">](https://github.com/magnaprog/CETUS/blob/ae2ea523b774dacca70a87d66cf437d76fae6852/training/encoder-comparisons/docs/FITTING_SENSITIVITY.md#numerical-checks "Read the numerical checks for CETUS") [<img src="profile/logs.svg" width="44" height="27" alt="Trace a CETUS iteration count with ARES">](https://magnapercept.com/research/ares "Trace a CETUS iteration count with ARES")
 
-**NOAA DART pressure anomalies**<br>
+**VAE anomaly algorithm**<br>
 An iterative VAE screens seafloor pressure records for spikes, steps, and drift.<br>
 [<img src="profile/paper.svg" width="24" height="27" alt="Read the early DART preprint">](https://arxiv.org/abs/2412.16375 "Read the early DART preprint") [<img src="profile/data.svg" width="24" height="27" alt="Inspect the original NOAA DART observations">](https://www.ndbc.noaa.gov/view_text_file.php?filename=23461t2022.txt.gz&dir=data/historical/dart/ "Inspect the original NOAA DART observations") [<img src="profile/gap.svg" width="44" height="27" alt="Find the gap in NOAA’s buoy record">](https://magnapercept.com/research/early-dart "Find the gap in NOAA’s buoy record")
 
