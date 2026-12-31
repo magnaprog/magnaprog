@@ -9,15 +9,15 @@ I’m an aerospace engineer and AI researcher. At [FDL Heliolab](https://fdl.ai/
 <details>
 <summary>Icon guide</summary>
 
-<a><img align="middle" src="profile/fees.svg" width="42" height="26" alt=""></a>&nbsp;Interactive&nbsp;demo<br>
-<a><img align="middle" src="profile/paper.svg" width="23" height="26" alt=""></a>&nbsp;Paper &nbsp; <a><img align="middle" src="profile/poster.svg" width="23" height="26" alt=""></a>&nbsp;Poster &nbsp; <a><img align="middle" src="profile/slides.svg" width="23" height="26" alt=""></a>&nbsp;Slides<br>
-<a><img align="middle" src="profile/code.svg" width="23" height="26" alt=""></a>&nbsp;Code &nbsp; <a><img align="middle" src="profile/data.svg" width="23" height="26" alt=""></a>&nbsp;Data &nbsp; <a><img align="middle" src="profile/checks.svg" width="23" height="26" alt=""></a>&nbsp;Checks<br>
-<a><img align="middle" src="profile/program.svg" width="23" height="26" alt=""></a>&nbsp;Program &nbsp; <a><img align="middle" src="profile/schedule.svg" width="23" height="26" alt=""></a>&nbsp;Schedule<br>
-<a><img align="middle" src="profile/recording.svg" width="23" height="26" alt=""></a>&nbsp;Recording &nbsp; <a><img align="middle" src="profile/interface.svg" width="23" height="26" alt=""></a>&nbsp;Interface
+<picture><img align="middle" src="profile/fees.svg" width="42" height="26" alt=""></picture>&nbsp;Interactive&nbsp;demo<br>
+<picture><img align="middle" src="profile/paper.svg" width="23" height="26" alt=""></picture>&nbsp;Paper &nbsp; <picture><img align="middle" src="profile/poster.svg" width="23" height="26" alt=""></picture>&nbsp;Poster &nbsp; <picture><img align="middle" src="profile/slides.svg" width="23" height="26" alt=""></picture>&nbsp;Slides<br>
+<picture><img align="middle" src="profile/code.svg" width="23" height="26" alt=""></picture>&nbsp;Code &nbsp; <picture><img align="middle" src="profile/data.svg" width="23" height="26" alt=""></picture>&nbsp;Data &nbsp; <picture><img align="middle" src="profile/checks.svg" width="23" height="26" alt=""></picture>&nbsp;Checks<br>
+<picture><img align="middle" src="profile/program.svg" width="23" height="26" alt=""></picture>&nbsp;Program &nbsp; <picture><img align="middle" src="profile/schedule.svg" width="23" height="26" alt=""></picture>&nbsp;Schedule<br>
+<picture><img align="middle" src="profile/recording.svg" width="23" height="26" alt=""></picture>&nbsp;Recording &nbsp; <picture><img align="middle" src="profile/interface.svg" width="23" height="26" alt=""></picture>&nbsp;Interface
 
 </details>
 
-## <a><img src="profile/neurips-2026.svg" alt="" width="64" height="20" align="middle"></a> NeurIPS workshops,&nbsp;2026
+## <picture><img src="profile/neurips-2026.svg" alt="" width="64" height="20" align="middle"></picture> NeurIPS workshops,&nbsp;2026
 
 **QuantCortex** · [Trust-AI-Eval](https://neurips.cc/virtual/2026/loc/sydney/workshop/137525)<br>
 Jimmy Chan and I tested how trading fees affect the Sharpe ratios of ETF strategies.<br>
@@ -31,7 +31,7 @@ Copying part of a reading can cut reconstruction error without improving the gen
 I tested whether magnetic field constraints help diffusion models fill gaps in the data.<br>
 [<img src="profile/paper.svg" width="32" height="36" alt="Read the solar wind diffusion paper">](https://arxiv.org/abs/2611.38528 "Read the solar wind diffusion paper") [<img src="profile/poster.svg" width="32" height="36" alt="View the solar wind diffusion poster">](https://github.com/magnaprog/diffusion-constraints/blob/main/presentation/Poster.pdf "View the solar wind diffusion poster") [<img src="profile/program.svg" width="32" height="36" alt="Find the solar wind diffusion paper in the NeurIPS program">](https://neurips.cc/virtual/2026/search?query=Algebraic+Completion "Find the solar wind diffusion paper in the NeurIPS program") [<img src="profile/code.svg" width="32" height="36" alt="Browse the solar wind diffusion code">](https://github.com/magnaprog/diffusion-constraints "Browse the solar wind diffusion code") [<img src="profile/wind.svg" width="58" height="36" alt="Reveal the missing hour of solar wind data">](https://magnapercept.com/research/solar "Reveal the missing hour of solar wind data")
 
-## <a><img src="profile/neurips-2025.svg" alt="" width="64" height="20" align="middle"></a> NeurIPS workshops,&nbsp;2025
+## <picture><img src="profile/neurips-2025.svg" alt="" width="64" height="20" align="middle"></picture> NeurIPS workshops,&nbsp;2025
 
 **Reasoning With a Star** · [ML4PS](https://neurips.cc/virtual/2025/loc/san-diego/workshop/109577)<br>
 We tested AI agents on problems from NASA and UCAR’s heliophysics summer school.<br>
@@ -41,7 +41,7 @@ We tested AI agents on problems from NASA and UCAR’s heliophysics summer schoo
 When a tool returned data for the wrong day, we had another agent check its replies.<br>
 [<img src="profile/paper.svg" width="32" height="36" alt="Read the heliophysics orchestration paper">](https://doi.org/10.56272/8etcg10b "Read the heliophysics orchestration paper") [<img src="profile/poster.svg" width="32" height="36" alt="View the heliophysics orchestration poster">](https://neurips.cc/media/PosterPDFs/NeurIPS%202025/125788.png "View the heliophysics orchestration poster") [<img src="profile/program.svg" width="32" height="36" alt="Heliophysics orchestration in the NeurIPS program">](https://neurips.cc/virtual/2025/loc/san-diego/125788 "Heliophysics orchestration in the NeurIPS program") [<img src="profile/reports.svg" width="58" height="36" alt="Check the dates on the sunspot reports">](https://magnapercept.com/research/orchestration "Check the dates on the sunspot reports")
 
-## <a><img src="profile/noaa.svg" alt="" width="64" height="20" align="middle"></a> [NOAA AI Workshop](https://www.noaa.gov/ai/events/8th-ncai-workshop-2026)
+## <picture><img src="profile/noaa.svg" alt="" width="64" height="20" align="middle"></picture> [NOAA AI Workshop](https://www.noaa.gov/ai/events/8th-ncai-workshop-2026)
 
 **Ocean hazard alerts**<br>
 I checked whether a single dip in seafloor pressure could trigger a review.<br>
@@ -51,13 +51,13 @@ I checked whether a single dip in seafloor pressure could trigger a review.<br>
 At JPL, I built a tool to compare pressure readings with models and satellite estimates.<br>
 [<img src="profile/program.svg" width="32" height="36" alt="Ocean Analysis Toolbox in the NOAA program, August 26, 2026">](https://noaaai2026.sched.com/event/d4a4bda075032d585ed32c4dd2a70825 "Ocean Analysis Toolbox in the NOAA program, August 26, 2026") [<img src="profile/recording.svg" width="32" height="36" alt="Watch the NOAA data tools session">](https://youtu.be/hBf8fQwnenw "Watch the NOAA data tools session") [<img src="profile/interface.svg" width="32" height="36" alt="See the original JPL interface">](https://magnapercept.com/profile#jpl "See the original JPL interface") [<img src="profile/spikes.svg" width="58" height="36" alt="Test the spike filter on simulated data">](https://magnapercept.com/research/toolbox "Test the spike filter on simulated data")
 
-## <a><img src="profile/eddy.svg" alt="" width="64" height="20" align="middle"></a> [NASA Eddy Symposium](https://cpaess.ucar.edu/meetings/nasa-5th-eddy-cross-disciplinary-symposium)
+## <picture><img src="profile/eddy.svg" alt="" width="64" height="20" align="middle"></picture> [NASA Eddy Symposium](https://cpaess.ucar.edu/meetings/nasa-5th-eddy-cross-disciplinary-symposium)
 
 **[PISCES](https://cpaess.ucar.edu/abstract-5th-eddy/physics-informed-convolutional-autoencoder-solar-wind-anomaly-detection-and-space "Read the PISCES symposium abstract")**<br>
 Alison March and I trained an autoencoder to reconstruct solar wind measurements.<br>
 [<img src="profile/paper.svg" width="32" height="36" alt="Read the PISCES preprint">](https://arxiv.org/abs/2609.28022 "Read the PISCES preprint") [<img src="profile/poster.svg" width="32" height="36" alt="View the PISCES poster">](https://cpaess.ucar.edu/sites/default/files/poster-5th-eddy/march-alison-poster.pdf "View the PISCES poster") [<img src="profile/program.svg" width="32" height="36" alt="View the NASA Eddy Symposium agenda">](https://cpaess.ucar.edu/meetings/nasa-5th-eddy-cross-disciplinary-symposium-agenda "View the NASA Eddy Symposium agenda") [<img src="profile/slides.svg" width="32" height="36" alt="View Alison March’s slides">](https://cpaess.ucar.edu/sites/default/files/punch-6-presentation/march-alison.pdf "View Alison March’s slides") [<img src="profile/code.svg" width="32" height="36" alt="Browse the PISCES code">](https://github.com/magnaprog/PISCES "Browse the PISCES code") [<img src="profile/storm.svg" width="58" height="36" alt="Replay the Gannon storm in PISCES">](https://magnapercept.com/research/pisces "Replay the Gannon storm in PISCES")
 
-## <a><img src="profile/titan.svg" alt="" width="64" height="20" align="middle"></a> Preprints and software
+## <picture><img src="profile/titan.svg" alt="" width="64" height="20" align="middle"></picture> Preprints and software
 
 **CETUS**<br>
 I tested whether [features learned from Earth images](https://github.com/magnaprog/CETUS/tree/main/experiments/encoder-comparisons) helped classify terrain on Titan.<br>
@@ -74,7 +74,7 @@ A flat stretch in my pressure plot turned out to be missing data.<br>
 [Browse papers and talks by topic](https://magnapercept.com/papers)
 
 <details>
-<summary><a><img src="profile/engineering.svg" alt="" width="64" height="20" align="middle"></a> <strong>Engineering and open source</strong></summary>
+<summary><picture><img src="profile/engineering.svg" alt="" width="64" height="20" align="middle"></picture> <strong>Engineering and open source</strong></summary>
 
 - **[UCLA CubeSat](https://magnapercept.com/profile#rapid)**. I wrote [Python code](https://github.com/magnaprog/CubeSat-Data-Procressing-and-Downlink/blob/b87bab6eac786e2c1ff60170adf172247887f6ed/compress_image.py) to reconstruct images from fewer components.
 - **[Solar imaging](https://magnapercept.com/resume#lockheed)**. At Lockheed Martin, I optimized code for IRIS and MUSE.
