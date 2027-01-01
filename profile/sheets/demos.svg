@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-5 -6 44 27" width="58" height="36" shape-rendering="crispEdges">
+  <style>.icon { display: none } .icon:target { display: inline }</style>
+  <g class="icon" id="fees">
+  <title>Trading costs</title>
+  <defs><linearGradient id="fees-sky" x2="0" y2="1"><stop stop-color="#142449"/><stop offset="1" stop-color="#444075"/></linearGradient></defs>
+  <path fill="#e69783" d="M3 0H31V1H32V2H34V16H32V17H31V18H3V17H2V16H0V2H2V1H3Z"/>
+  <path fill="url(#fees-sky)" d="M3 1H31V2H32V3H33V15H32V16H31V17H3V16H2V15H1V3H2V2H3Z"/>
+  <path fill="#98c7ef" d="M3 5h1v1H3zM19 3h1v1h-1zM29 4h1v1h-1zM16 14h1v1h-1zM4 13h1v1H4zM30 13h1v1h-1z"/>
+  <path fill="#515080" d="M4 6h14v1H4zM4 11h14v1H4z"/>
+  <path fill="#59e1de" d="M5 8h1v7H5zM4 10h3v3H4zM13 3h1v10h-1zM12 5h3v5h-3z"/>
+  <path fill="#ff8a89" d="M9 6h1v8H9zM8 7h3v4H8zM17 4h1v7h-1zM16 6h3v3h-3z"/>
+  <path fill="#ffc06b" d="M21 6h-1V5h1zM23 3h1v2h-1zM26 6V5h1v1zM20 9h2v1h-2z"/>
+  <path fill="#102344" d="M22 6h3v1h1v1h1v1h1v1h1v1h1v2h-2v1h1v2h-4v-2h-1v1h-2z"/>
+  <path fill="#fff6da" d="M23 7h1v1h1v1h1v1h1v1h1v1h-2v1h1v2h-1v-1h-1v-2h-1v1h-1z"/>
+  </g>
+  <g class="icon" id="copy">
+  <title>Pressure reconstruction</title>
+  <defs><linearGradient id="copy-sky" x2="0" y2="1"><stop stop-color="#142449"/><stop offset="1" stop-color="#444075"/></linearGradient></defs>
+  <path fill="#e69783" d="M3 0H31V1H32V2H34V16H32V17H31V18H3V17H2V16H0V2H2V1H3Z"/>
+  <path fill="url(#copy-sky)" d="M3 1H31V2H32V3H33V15H32V16H31V17H3V16H2V15H1V3H2V2H3Z"/>
+  <path fill="#98c7ef" d="M3 5h1v1H3zM19 3h1v1h-1zM29 4h1v1h-1zM16 14h1v1h-1zM4 13h1v1H4zM30 13h1v1h-1z"/>
+  <path fill="#83b4ef" d="M3 10h2V8h2V6h2v1h2v3h2v2h2v-1h2V9h2v2h-2v2h-2v1h-2v-2h-2v-1H9V8H7v2H5v2H3z"/>
+  <path fill="#ffc06b" d="M3 9h2V7h1V5h1V4h2v1h1v2h1v2h2v1h2V9h2V7h2v1h-2v2h-2v1h-2v-1h-2V9H9V6H7v2H6v1H5v1H3z"/>
+  <path fill="#def5ff" d="M7 4h2v2H7zM13 9h2v2h-2z"/>
+  <path fill="#ffc06b" d="M21 6h-1V5h1zM23 3h1v2h-1zM26 6V5h1v1zM20 9h2v1h-2z"/>
+  <path fill="#102344" d="M22 6h3v1h1v1h1v1h1v1h1v1h1v2h-2v1h1v2h-4v-2h-1v1h-2z"/>
+  <path fill="#fff6da" d="M23 7h1v1h1v1h1v1h1v1h1v1h-2v1h1v2h-1v-1h-1v-2h-1v1h-1z"/>
+  </g>
+  <g class="icon" id="wind">
+  <title>Solar wind</title>
+  <defs><linearGradient id="wind-sky" x2="0" y2="1"><stop stop-color="#142449"/><stop offset="1" stop-color="#444075"/></linearGradient></defs>
+  <path fill="#e69783" d="M3 0H31V1H32V2H34V16H32V17H31V18H3V17H2V16H0V2H2V1H3Z"/>
+  <path fill="url(#wind-sky)" d="M3 1H31V2H32V3H33V15H32V16H31V17H3V16H2V15H1V3H2V2H3Z"/>
+  <path fill="#98c7ef" d="M3 5h1v1H3zM19 3h1v1h-1zM29 4h1v1h-1zM16 14h1v1h-1zM4 13h1v1H4zM30 13h1v1h-1z"/>
+  <path fill="#ff8a89" d="M3 6h1V5h1V4h5v1h2v2h1v4h-1v2h-2v1H5v-1H4v-1H3z"/>
+  <path fill="#ffc06b" d="M4 7h1V6h1V5h3v1h2v2h1v2h-1v2H9v1H6v-1H5v-1H4z"/>
+  <path fill="#fff3bf" d="M5 7h2V6h1v2H6v2H5zM8 10h2v1H8z"/>
+  <path fill="#59e1de" d="M13 5h2V4h3v1h-3v1h-2zM14 8h4v1h-4zM14 11h2v1h3v1h-3v-1h-2zM12 13h1v1h-1z"/>
+  <path fill="#ffc06b" d="M21 6h-1V5h1zM23 3h1v2h-1zM26 6V5h1v1zM20 9h2v1h-2z"/>
+  <path fill="#102344" d="M22 6h3v1h1v1h1v1h1v1h1v1h1v2h-2v1h1v2h-4v-2h-1v1h-2z"/>
+  <path fill="#fff6da" d="M23 7h1v1h1v1h1v1h1v1h1v1h-2v1h1v2h-1v-1h-1v-2h-1v1h-1z"/>
+  </g>
+  <g class="icon" id="tail">
+  <title>Earth’s magnetic tail</title>
+  <defs><linearGradient id="tail-sky" x2="0" y2="1"><stop stop-color="#142449"/><stop offset="1" stop-color="#444075"/></linearGradient></defs>
+  <path fill="#e69783" d="M3 0H31V1H32V2H34V16H32V17H31V18H3V17H2V16H0V2H2V1H3Z"/>
+  <path fill="url(#tail-sky)" d="M3 1H31V2H32V3H33V15H32V16H31V17H3V16H2V15H1V3H2V2H3Z"/>
+  <path fill="#98c7ef" d="M3 5h1v1H3zM19 3h1v1h-1zM29 4h1v1h-1zM16 14h1v1h-1zM4 13h1v1H4zM30 13h1v1h-1z"/>
+  <path fill="#3b86d0" d="M5 7h1V6h4v1h1v4h-1v1H6v-1H5z"/>
+  <path fill="#59e1de" d="M5 7h2v1h1v1h2v1H9v2H8v-2H6V9H5zM9 6h1v1H9z"/>
+  <path fill="#def5ff" d="M6 6h2v1H6zM6 11h1v1H6z"/>
+  <path fill="#ffc06b" d="M19 5h-4V4h-5V3H6v1H4v2H3v6h1v2h2v1h4v-1h5v-1h4v-1h-5v1H9v1H6v-1H5v-2H4V7h1V5h1V4h3v1h5v1h5zM12 7h2v1h5v2h-5v1h-2v-1h1V8h-1z"/>
+  <path fill="#ffc06b" d="M21 6h-1V5h1zM23 3h1v2h-1zM26 6V5h1v1zM20 9h2v1h-2z"/>
+  <path fill="#102344" d="M22 6h3v1h1v1h1v1h1v1h1v1h1v2h-2v1h1v2h-4v-2h-1v1h-2z"/>
+  <path fill="#fff6da" d="M23 7h1v1h1v1h1v1h1v1h1v1h-2v1h1v2h-1v-1h-1v-2h-1v1h-1z"/>
+  </g>
+  <g class="icon" id="reports">
+  <title>Sunspot reports</title>
+  <defs><linearGradient id="reports-sky" x2="0" y2="1"><stop stop-color="#142449"/><stop offset="1" stop-color="#444075"/></linearGradient></defs>
+  <path fill="#e69783" d="M3 0H31V1H32V2H34V16H32V17H31V18H3V17H2V16H0V2H2V1H3Z"/>
+  <path fill="url(#reports-sky)" d="M3 1H31V2H32V3H33V15H32V16H31V17H3V16H2V15H1V3H2V2H3Z"/>
+  <path fill="#98c7ef" d="M3 5h1v1H3zM19 3h1v1h-1zM29 4h1v1h-1zM16 14h1v1h-1zM4 13h1v1H4zM30 13h1v1h-1z"/>
+  <path fill="#83b4ef" d="M3 3h9v11H3z"/>
+  <path fill="#102344" d="M4 5h7v8H4z"/>
+  <path fill="#def5ff" d="M6 5h9v10H6z"/>
+  <path fill="#338eaa" d="M7 6h7v2H7zM7 9h3v1H7zM7 11h3v1H7zM7 13h4v1H7z"/>
+  <path fill="#992f4c" d="M12 8h5v1h1v5h-1v1h-5v-1h-1V9h1z"/>
+  <path fill="#ffc06b" d="M13 8h3v1h1v1h1v3h-1v1h-1v1h-3v-1h-1v-1h-1v-3h1V9h1z"/>
+  <path fill="#853455" d="M13 10h1v1h-1zM15 11h2v1h-2zM14 12h1v1h-1z"/>
+  <path fill="#ffc06b" d="M21 6h-1V5h1zM23 3h1v2h-1zM26 6V5h1v1zM20 9h2v1h-2z"/>
+  <path fill="#102344" d="M22 6h3v1h1v1h1v1h1v1h1v1h1v2h-2v1h1v2h-4v-2h-1v1h-2z"/>
+  <path fill="#fff6da" d="M23 7h1v1h1v1h1v1h1v1h1v1h-2v1h1v2h-1v-1h-1v-2h-1v1h-1z"/>
+  </g>
+  <g class="icon" id="buoy">
+  <title>Seafloor pressure</title>
+  <defs><linearGradient id="buoy-sky" x2="0" y2="1"><stop stop-color="#142449"/><stop offset="1" stop-color="#444075"/></linearGradient></defs>
+  <path fill="#e69783" d="M3 0H31V1H32V2H34V16H32V17H31V18H3V17H2V16H0V2H2V1H3Z"/>
+  <path fill="url(#buoy-sky)" d="M3 1H31V2H32V3H33V15H32V16H31V17H3V16H2V15H1V3H2V2H3Z"/>
+  <path fill="#98c7ef" d="M3 5h1v1H3zM19 3h1v1h-1zM29 4h1v1h-1zM16 14h1v1h-1zM4 13h1v1H4zM30 13h1v1h-1z"/>
+  <path fill="#338eaa" d="M2 12h17v2H2zM5 14h10v1H5z"/>
+  <path fill="#59e1de" d="M2 11h4v1H2zM6 12h6v1H6zM14 11h5v1h-5zM3 14h4v1H3zM13 14h4v1h-4z"/>
+  <path fill="#fff3bf" d="M10 4h1v6h-1zM8 6h5v1H8zM7 8h7v2H7z"/>
+  <path fill="#ff7059" d="M9 3h3v2H9zM6 10h9v2H6zM8 12h5v1H8z"/>
+  <path fill="#ffc06b" d="M6 10h6v1H6zM6 4h1v1H6zM14 4h1v1h-1z"/>
+  <path fill="#ffc06b" d="M21 6h-1V5h1zM23 3h1v2h-1zM26 6V5h1v1zM20 9h2v1h-2z"/>
+  <path fill="#102344" d="M22 6h3v1h1v1h1v1h1v1h1v1h1v2h-2v1h1v2h-4v-2h-1v1h-2z"/>
+  <path fill="#fff6da" d="M23 7h1v1h1v1h1v1h1v1h1v1h-2v1h1v2h-1v-1h-1v-2h-1v1h-1z"/>
+  </g>
+  <g class="icon" id="spikes">
+  <title>Spike filter</title>
+  <defs><linearGradient id="spikes-sky" x2="0" y2="1"><stop stop-color="#142449"/><stop offset="1" stop-color="#444075"/></linearGradient></defs>
+  <path fill="#e69783" d="M3 0H31V1H32V2H34V16H32V17H31V18H3V17H2V16H0V2H2V1H3Z"/>
+  <path fill="url(#spikes-sky)" d="M3 1H31V2H32V3H33V15H32V16H31V17H3V16H2V15H1V3H2V2H3Z"/>
+  <path fill="#98c7ef" d="M3 5h1v1H3zM19 3h1v1h-1zM29 4h1v1h-1zM16 14h1v1h-1zM4 13h1v1H4zM30 13h1v1h-1z"/>
+  <path fill="#83b4ef" d="M3 10h16v1H3zM5 9h1v3H5zM16 9h1v3h-1z"/>
+  <path fill="#59e1de" d="M3 9h4V8h1v2H3zM10 11h1v1h-1zM12 9h3v1h-2v1h-1zM15 10h4v1h-4z"/>
+  <path fill="#ff8a89" d="M8 4h2v7H8zM13 11h2v3h-2z"/>
+  <path fill="#fff3bf" d="M8 4h2v2H8zM13 13h2v1h-2z"/>
+  <path fill="#ffc06b" d="M21 6h-1V5h1zM23 3h1v2h-1zM26 6V5h1v1zM20 9h2v1h-2z"/>
+  <path fill="#102344" d="M22 6h3v1h1v1h1v1h1v1h1v1h1v2h-2v1h1v2h-4v-2h-1v1h-2z"/>
+  <path fill="#fff6da" d="M23 7h1v1h1v1h1v1h1v1h1v1h-2v1h1v2h-1v-1h-1v-2h-1v1h-1z"/>
+  </g>
+  <g class="icon" id="storm">
+  <title>Gannon storm</title>
+  <defs><linearGradient id="storm-sky" x2="0" y2="1"><stop stop-color="#142449"/><stop offset="1" stop-color="#444075"/></linearGradient></defs>
+  <path fill="#e69783" d="M3 0H31V1H32V2H34V16H32V17H31V18H3V17H2V16H0V2H2V1H3Z"/>
+  <path fill="url(#storm-sky)" d="M3 1H31V2H32V3H33V15H32V16H31V17H3V16H2V15H1V3H2V2H3Z"/>
+  <path fill="#98c7ef" d="M3 5h1v1H3zM19 3h1v1h-1zM29 4h1v1h-1zM16 14h1v1h-1zM4 13h1v1H4zM30 13h1v1h-1z"/>
+  <path fill="#7772cc" d="M2 4h2v5H2zM6 6h2v5H6zM10 8h2v4h-2zM14 5h2v5h-2zM18 4h1v4h-1z"/>
+  <path fill="#3a999f" d="M3 5h2v5H3zM5 6h3v4H5zM8 7h5v4H8zM13 6h2v4h-2zM15 5h3v4h-3z"/>
+  <path fill="#96ffda" d="M3 5h2v2H3zM5 6h2v2H5zM7 7h2v2H7zM9 8h3v2H9zM12 7h2v2h-2zM14 6h2v2h-2zM16 5h2v2h-2zM18 4h1v2h-1z"/>
+  <path fill="#102344" d="M3 13h3v-1h3v1h2v1h2v-1h2v-2h2v2h2v2H3z"/>
+  <path fill="#ffc06b" d="M21 6h-1V5h1zM23 3h1v2h-1zM26 6V5h1v1zM20 9h2v1h-2z"/>
+  <path fill="#102344" d="M22 6h3v1h1v1h1v1h1v1h1v1h1v2h-2v1h1v2h-4v-2h-1v1h-2z"/>
+  <path fill="#fff6da" d="M23 7h1v1h1v1h1v1h1v1h1v1h-2v1h1v2h-1v-1h-1v-2h-1v1h-1z"/>
+  </g>
+  <g class="icon" id="atlas">
+  <title>Titan radar atlas</title>
+  <defs><linearGradient id="atlas-sky" x2="0" y2="1"><stop stop-color="#142449"/><stop offset="1" stop-color="#444075"/></linearGradient></defs>
+  <path fill="#e69783" d="M3 0H31V1H32V2H34V16H32V17H31V18H3V17H2V16H0V2H2V1H3Z"/>
+  <path fill="url(#atlas-sky)" d="M3 1H31V2H32V3H33V15H32V16H31V17H3V16H2V15H1V3H2V2H3Z"/>
+  <path fill="#98c7ef" d="M3 5h1v1H3zM19 3h1v1h-1zM29 4h1v1h-1zM16 14h1v1h-1zM4 13h1v1H4zM30 13h1v1h-1z"/>
+  <path fill="#bc6164" d="M7 4h1V3h6v1h1v1h1v2h1v5h-1v1h-1v1h-1v1H8v-1H6v-2H5V7h1V5h1z"/>
+  <path fill="#ffc06b" d="M7 4h1V3h5v1h1v2h1v5h-1v1h-1v1h-2v1H8v-1H7v-1H6v-2H5V7h1V5h1z"/>
+  <path fill="#eb8951" d="M6 7h4v1H6zM9 10h7v1H9zM11 5h4v1h-4zM6 12h6v1H7z"/>
+  <path fill="#fff3bf" d="M7 5h2V4h3v1H9v1H7zM6 8h3v1H6z"/>
+  <path fill="#def5ff" d="M2 4h3V3H2zM2 4h1v2H2zM17 14h2v-2h1v3h-3z"/>
+  <path fill="#ffc06b" d="M21 6h-1V5h1zM23 3h1v2h-1zM26 6V5h1v1zM20 9h2v1h-2z"/>
+  <path fill="#102344" d="M22 6h3v1h1v1h1v1h1v1h1v1h1v2h-2v1h1v2h-4v-2h-1v1h-2z"/>
+  <path fill="#fff6da" d="M23 7h1v1h1v1h1v1h1v1h1v1h-2v1h1v2h-1v-1h-1v-2h-1v1h-1z"/>
+  </g>
+  <g class="icon" id="logs">
+  <title>Solver logs</title>
+  <defs><linearGradient id="logs-sky" x2="0" y2="1"><stop stop-color="#142449"/><stop offset="1" stop-color="#444075"/></linearGradient></defs>
+  <path fill="#e69783" d="M3 0H31V1H32V2H34V16H32V17H31V18H3V17H2V16H0V2H2V1H3Z"/>
+  <path fill="url(#logs-sky)" d="M3 1H31V2H32V3H33V15H32V16H31V17H3V16H2V15H1V3H2V2H3Z"/>
+  <path fill="#98c7ef" d="M3 5h1v1H3zM19 3h1v1h-1zM29 4h1v1h-1zM16 14h1v1h-1zM4 13h1v1H4zM30 13h1v1h-1z"/>
+  <path fill="#83b4ef" d="M3 3h12v11H3z"/>
+  <path fill="#102344" d="M4 5h10v8H4z"/>
+  <path fill="#59e1de" d="M5 6h2v1H5zM8 6h4v1H8zM5 8h2v1H5zM8 8h2v1H8zM5 10h2v1H5z"/>
+  <path fill="#ffc06b" d="M11 7h5v1h1v4h-1v1h-1v1h-4v-1h-1v-1H9V9h1V8h1zM16 12h1v1h1v1h1v1h-2v-1h-1z"/>
+  <path fill="#102344" d="M11 8h4v1h1v3h-1v1h-4v-1h-1V9h1z"/>
+  <path fill="#fff3bf" d="M11 10h4v1h-4z"/>
+  <path fill="#ffc06b" d="M21 6h-1V5h1zM23 3h1v2h-1zM26 6V5h1v1zM20 9h2v1h-2z"/>
+  <path fill="#102344" d="M22 6h3v1h1v1h1v1h1v1h1v1h1v2h-2v1h1v2h-4v-2h-1v1h-2z"/>
+  <path fill="#fff6da" d="M23 7h1v1h1v1h1v1h1v1h1v1h-2v1h1v2h-1v-1h-1v-2h-1v1h-1z"/>
+  </g>
+  <g class="icon" id="gap">
+  <title>Missing observations</title>
+  <defs><linearGradient id="gap-sky" x2="0" y2="1"><stop stop-color="#142449"/><stop offset="1" stop-color="#444075"/></linearGradient></defs>
+  <path fill="#e69783" d="M3 0H31V1H32V2H34V16H32V17H31V18H3V17H2V16H0V2H2V1H3Z"/>
+  <path fill="url(#gap-sky)" d="M3 1H31V2H32V3H33V15H32V16H31V17H3V16H2V15H1V3H2V2H3Z"/>
+  <path fill="#98c7ef" d="M3 5h1v1H3zM19 3h1v1h-1zM29 4h1v1h-1zM16 14h1v1h-1zM4 13h1v1H4zM30 13h1v1h-1z"/>
+  <path fill="#59e1de" d="M3 11h1V9h1V7h1V6h2v2H7v1H6v2H5v2H3zM14 10h1v2h1v-2h1V8h2v2h-1v2h-1v2h-3z"/>
+  <path fill="#ffc06b" d="M9 4h1v10H9zM12 4h1v10h-1z"/>
+  <path fill="#cb8b7a" d="M10 5h2v1h-2zM10 8h2v1h-2zM10 11h2v1h-2z"/>
+  <path fill="#ffc06b" d="M21 6h-1V5h1zM23 3h1v2h-1zM26 6V5h1v1zM20 9h2v1h-2z"/>
+  <path fill="#102344" d="M22 6h3v1h1v1h1v1h1v1h1v1h1v2h-2v1h1v2h-4v-2h-1v1h-2z"/>
+  <path fill="#fff6da" d="M23 7h1v1h1v1h1v1h1v1h1v1h-2v1h1v2h-1v-1h-1v-2h-1v1h-1z"/>
+  </g>
+</svg>

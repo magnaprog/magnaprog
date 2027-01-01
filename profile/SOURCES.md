@@ -14,6 +14,12 @@ The LinkedIn experience badge uses the wordmark from [LinkedIn’s brand downloa
 
 The icons keep the original pixel art at one SVG unit per CSS pixel in the README. Blank margins inside the SVGs keep the links at least 24 pixels wide and 27 pixels tall.
 
+### Updating an icon
+
+Edit the individual SVG in this directory. From the repository root, run `python3 profile/build_sheets.py` to regenerate the files in `profile/sheets/`. Run `python3 profile/build_sheets.py --check` to check the generated files and README references.
+
+Each image URL selects an icon by its fragment. For example, `actions.svg#paper` and `actions.svg#code` share a file and keep separate links and alt text in the README. WebKit and Chrome can fetch the file once. Firefox can request a copy for each fragment on the first visit, so the larger company logos stay separate.
+
 ## Skills
 
 The skill badges use the original SVGs from [Devicon v2.16.0](https://github.com/devicons/devicon/tree/v2.16.0/icons). Each file named `skill-NAME.svg` embeds the icon from `icons/NAME/NAME-original.svg`. The [Devicon license](DEVICON-LICENSE.txt) applies to these icons. Brand names and marks belong to their respective owners.

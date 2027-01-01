@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="92" height="34" viewBox="0 0 92 34">
+  <style>.icon { display: none } .icon:target { display: inline }</style>
+  <g class="icon" id="skill-pytorch">
+  <title>PyTorch</title>
+  <path fill="#10233c" stroke="#48729c" d="M5 3H87v2h3v24h-3v2H5v-2H2V5H5Z"/>
+  <!-- Devicon v2.16.0. See DEVICON-LICENSE.txt. -->
+  <path fill="#edf6ff" d="M8 6h20v2h2v18h-2v2H8v-2H6V8h2z"/>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" x="9" y="8" width="18" height="18"><path fill="#EE4C2C" d="M100.1 38.3l-9.2 9.2c15.1 15.1 15.1 39.4 0 54.3-15.1 15.1-39.4 15.1-54.3 0-15.1-15.1-15.1-39.4 0-54.3l24-24 3.4-3.4V2L27.8 38.2C7.7 58.3 7.7 90.8 27.8 111s52.6 20.1 72.4 0c20.1-20.2 20.1-52.5-.1-72.7z"/><circle fill="#EE4C2C" transform="rotate(-88.939 82.069 29.398) scale(.99997)" cx="82.1" cy="29.4" r="6.7"/></svg>
+  <text fill="#eff9ff" x="59" y="21" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="12">PyTorch</text>
+  </g>
+  <g class="icon" id="skill-tensorflow">
+  <title>TensorFlow</title>
+  <path fill="#10233c" stroke="#48729c" d="M5 3H87v2h3v24h-3v2H5v-2H2V5H5Z"/>
+  <!-- Devicon v2.16.0. See DEVICON-LICENSE.txt. -->
+  <path fill="#edf6ff" d="M8 6h20v2h2v18h-2v2H8v-2H6V8h2z"/>
+  <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 128 128" x="9" y="8" width="18" height="18">
+  <path d="m61.55 128-21.84-12.68V40.55L6.81 59.56l.08-28.32L61.55 0zM66.46 0v128l21.84-12.68V79.31l16.49 9.53-.1-24.63-16.39-9.36v-14.3l32.89 19.01-.08-28.32z" fill="#ff6f00" />
+</svg>
+  <text fill="#eff9ff" x="59" y="21" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="10">TensorFlow</text>
+  </g>
+  <g class="icon" id="skill-numpy">
+  <title>NumPy</title>
+  <path fill="#10233c" stroke="#48729c" d="M5 3H87v2h3v24h-3v2H5v-2H2V5H5Z"/>
+  <!-- Devicon v2.16.0. See DEVICON-LICENSE.txt. -->
+  <path fill="#edf6ff" d="M8 6h20v2h2v18h-2v2H8v-2H6V8h2z"/>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" x="9" y="8" width="18" height="18"><path fill="#4DABCF" d="m55.012 26.006-21.38-10.789L10.154 26.93l21.969 11.027Zm9.808 4.951L87.241 42.28 63.982 53.955l-22-11.043Zm29.948-15.581 23.037 11.552L97.2 37.272 74.735 25.938ZM84.853 10.4 64.113 0 43.598 10.24 64.97 21.014ZM68.64 99.702V128l25.122-12.537-.023-28.31ZM93.727 77.27l-.028-28.012-25.06 12.458V89.74Zm30.158-5.246v28.41l-21.43 10.69-.017-28.279zm0-9.935V34.25l-21.47 10.673.016 28.068z"/><path fill="#4c75cf" d="m59.77 61.716-16.918-8.512V89.97s-20.7-44.033-22.612-47.99c-.246-.513-1.263-1.07-1.522-1.209-3.731-1.947-14.603-7.45-14.603-7.45v64.977l15.04 8.063V72.382s20.478 39.346 20.689 39.78c.214.429 2.257 4.57 4.459 6.028 2.92 1.939 15.458 9.477 15.458 9.477z" /></svg>
+  <text fill="#eff9ff" x="59" y="21" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="12">NumPy</text>
+  </g>
+</svg>
