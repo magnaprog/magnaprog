@@ -1,19 +1,28 @@
-"""Build the profile's SVG sheets from the individual icons beside this script."""
+"""Export the GitHub profile's double-resolution PNGs and responsive SVG skills row."""
 
 import argparse
+import base64
 import re
+import subprocess
+import tempfile
 from pathlib import Path
 from xml.etree import ElementTree
 
+from playwright.sync_api import sync_playwright
+
 ROOT = Path(__file__).resolve().parent
-SHEETS = {
-    "contact": "website contact linkedin resume scholar orcid",
-    "wordmarks": "lockheed northrop micro1",
-    "guide": "guide-paper guide-code guide-recording",
-    "sections": "neurips-2026 neurips-2025 noaa eddy titan engineering",
-    "actions": "paper poster program code schedule data recording interface slides checks",
-    "demos": "fees copy wind tail reports buoy spikes storm atlas logs gap",
+BADGES = {
+    (84, 35): "website contact linkedin resume scholar orcid",
+    (100, 40): "fdl jpl lockheed northrop micro1 evaluation mercor cryogenics",
+    (189, 42): "guide-paper guide-code guide-recording",
+    (54, 17): "neurips-2026 neurips-2025 noaa eddy titan engineering",
+    (
+        24,
+        27,
+    ): "paper poster program code schedule data recording interface slides checks",
+    (44, 27): "fees copy wind tail reports buoy spikes storm atlas logs gap",
 }
+
 SKILLS = (
     "python cplusplus matlab java swift javascript "
     "pytorch tensorflow numpy pandas react docker"
@@ -65,27 +74,6 @@ def skill_row():
     )
 
 
-def render(names):
-    opening = None
-    groups = []
-    for name in names:
-        svg = (ROOT / f"{name}.svg").read_text(encoding="utf-8").strip()
-        tag, body = svg.split(">", 1)
-        if opening is None:
-            opening = tag
-        elif tag != opening:
-            raise ValueError(
-                f"{name} has different SVG dimensions or rendering settings"
-            )
-        # Several source files use the same IDs for their sky and halo gradients.
-        body = re.sub(
-            r'(id="|url\(#)([\w.-]+)', rf"\g<1>{name}-\2", body.removesuffix("</svg>")
-        )
-        groups.append(f'  <g class="icon" id="{name}">{body}  </g>')
-    style = "  <style>.icon { display: none } .icon:target { display: inline }</style>"
-    return "\n".join([opening + ">", style, *groups, "</svg>", ""])
-
-
 def validate(path, contents):
     root = ElementTree.fromstring(contents)
     ids = [node.attrib["id"] for node in root.iter() if "id" in node.attrib]
@@ -94,40 +82,81 @@ def validate(path, contents):
         raise ValueError(f"Duplicate or missing SVG IDs in {path.name}")
 
 
+def export_badges(folder):
+    # Render the same SVGs the profile used to display, including embedded logos.
+    with sync_playwright() as pw:
+        browser = pw.chromium.launch(channel="chrome")
+        page = browser.new_page(device_scale_factor=2)
+        page.set_content('<body style="margin:0"><img style="display:block"></body>')
+        image = page.locator("img")
+        for (width, height), group in BADGES.items():
+            for name in group.split():
+                svg = (ROOT / f"{name}.svg").read_bytes()
+                url = "data:image/svg+xml;base64," + base64.b64encode(svg).decode()
+                image.evaluate(
+                    """async (img, [src, width, height]) => {
+                        img.width = width;
+                        img.height = height;
+                        img.src = src;
+                        await img.decode();
+                    }""",
+                    [url, width, height],
+                )
+                image.screenshot(path=folder / f"{name}.png", omit_background=True)
+        browser.close()
+    subprocess.run(
+        ["optipng", "-quiet", "-o2", *sorted(folder.glob("*.png"))], check=True
+    )
+
+
+def check_references(readme, labels):
+    if readme.count('/profile/skills.svg"') != 1 or f'alt="{labels}"' not in readme:
+        raise SystemExit("Check the skill row path and alt text in the README")
+    expected = {
+        f"{name}.png": size for size, group in BADGES.items() for name in group.split()
+    }
+    seen = set()
+    for tag in re.findall(r"<img [^>]+>", readme):
+        attrs = dict(re.findall(r'(\w+)="([^"]*)"', tag))
+        src = attrs["src"]
+        if "/profile/" not in src or src.endswith("/profile/skills.svg"):
+            continue
+        name = src.split("/profile/images/")[-1]
+        if expected.get(name) != (int(attrs["width"]), int(attrs["height"])):
+            raise SystemExit(f"Unexpected image path or display size: {src}")
+        seen.add(name)
+    if expected.keys() != seen:
+        raise SystemExit(f"Missing README images: {sorted(expected.keys() - seen)}")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
-        "--check", action="store_true", help="Check existing files without writing"
+        "--check",
+        action="store_true",
+        help="Compare exports without changing the profile",
     )
     args = parser.parse_args()
-
-    def output(path, contents):
-        validate(path, contents)
-        if args.check:
-            if path.read_text(encoding="utf-8") != contents:
-                raise SystemExit(
-                    f"Rebuild {path.name} with python3 profile/build_sheets.py"
-                )
-        else:
-            path.parent.mkdir(exist_ok=True)
-            path.write_text(contents, encoding="utf-8")
-
-    expected = set()
-    for sheet, items in SHEETS.items():
-        names = items.split()
-        path = ROOT / "sheets" / f"{sheet}.svg"
-        output(path, render(names))
-        expected.update(f"{sheet}.svg#{name}" for name in names)
-    readme = (ROOT.parent / "README.md").read_text(encoding="utf-8")
     labels, row = skill_row()
-    if readme.count('/profile/skills.svg"') != 1 or f'alt="{labels}"' not in readme:
-        raise SystemExit("Check the skill row path and alt text in the README")
-    output(ROOT / "skills.svg", row)
-    actual = set(re.findall(r'src="[^"]*/profile/sheets/([^"]+)"', readme))
-    if expected != actual:
-        raise SystemExit(
-            f"README image references differ from the sheets: {sorted(expected ^ actual)}"
-        )
+    validate(ROOT / "skills.svg", row)
+    check_references((ROOT.parent / "README.md").read_text(encoding="utf-8"), labels)
+    with tempfile.TemporaryDirectory() as tmp:
+        output = Path(tmp)
+        (output / "skills.svg").write_text(row, encoding="utf-8")
+        (output / "images").mkdir()
+        export_badges(output / "images")
+        for source in sorted(output.rglob("*")):
+            if not source.is_file():
+                continue
+            dest = ROOT / source.relative_to(output)
+            if args.check:
+                if not dest.is_file() or dest.read_bytes() != source.read_bytes():
+                    raise SystemExit(
+                        f"Rebuild {dest.name} with python3 profile/build_sheets.py"
+                    )
+            else:
+                dest.parent.mkdir(exist_ok=True)
+                dest.write_bytes(source.read_bytes())
 
 
 if __name__ == "__main__":
