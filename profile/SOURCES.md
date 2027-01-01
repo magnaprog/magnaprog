@@ -23,3 +23,5 @@ Each image URL selects an icon by its fragment. For example, `actions.svg#paper`
 ## Skills
 
 The skill badges use the original SVGs from [Devicon v2.16.0](https://github.com/devicons/devicon/tree/v2.16.0/icons). Each file named `skill-NAME.svg` embeds the icon from `icons/NAME/NAME-original.svg`. The [Devicon license](DEVICON-LICENSE.txt) applies to these icons. Brand names and marks belong to their respective owners.
+
+The README loads all twelve skill logos from `skills.svg`. At widths of 555 pixels or less, the row gives more room to the logos and leaves the names in the image’s alt text. Edit the original `skill-NAME.svg` files and rebuild the sheets to update the row. The previous skill sheets remain available for older copies of the README.
