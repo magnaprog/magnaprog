@@ -18,6 +18,8 @@ The PNGs have twice the width and height displayed in the README. Transparent ma
 
 Edit the individual SVG in this directory. The exporter uses Python 3, Playwright for Python, Google Chrome, and OptiPNG. From the repository root, run `python3 profile/build_sheets.py` to rebuild the PNGs and `skills.svg`. Run `python3 profile/build_sheets.py --check` on the same system to compare a fresh export with the saved files and check the README references. Chrome versions and installed fonts can affect the rendered pixels.
 
+The README loads these images from jsDelivr at a specific commit. GitHub passes them through its image proxy, and browsers can keep them for a year. Files linked directly from GitHub expire after five minutes, so each later visit requests every image again, and any refused request leaves a broken image. After changing an image, commit it, then put that commit’s full hash in every image URL in the README. The profile shows the old image until the hash changes.
+
 Older copies of the README reference the files in `sheets/`. Those URLs rely on the fragment after `#` to select a picture. Without the fragment, all the pictures in a sheet stay hidden. The current README links directly to files such as `images/paper.png`.
 
 ## Skills
